@@ -1,0 +1,101 @@
+.floating-navbar {
+    width: 100%;
+    position: fixed;
+    top: 20px;
+    z-index: 999;
+    display: flex;
+    justify-content: center;
+}
+
+.rounded-nav {
+    background: rgba(255, 255, 255, 0.521) !important;
+    border-radius: 50px;
+    width: 85%;
+    padding: 10px 25px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.2);
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 25px;
+}
+
+/* .nav-links {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #000;
+  font-size: 15px;
+  transition: 0.2s;
+}
+
+.nav-links a:hover {
+  color: #f7f7f7;
+} */
+
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #000;
+    font-size: 15px;
+
+    display: inline-block;
+
+    padding: 8px 15px;
+
+    transition: background-color 0.3s, border-radius 0.3s, color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #f7f7f7;
+
+    background-color: rgba(0, 0, 0, 0.501);
+
+    border-radius: 20px;
+}
+
+.nav-links a.active {
+    background-color: #3498db;
+
+    color: white;
+
+    border-radius: 20px;
+}
+
+.nav-links a:active {
+    background-color: #2980b9;
+    transform: translateY(1px);
+}
+
+
+.nav-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.login-btn {
+    background: #eee;
+    padding: 6px 16px;
+    border-radius: 25px;
+    text-decoration: none;
+    color: #000;
+}
+
+.signup-btn {
+    background: #000;
+    padding: 6px 20px;
+    border-radius: 25px;
+    color: white;
+    text-decoration: none;
+}
